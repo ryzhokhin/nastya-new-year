@@ -1,0 +1,21 @@
+.confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 99;
+  overflow: hidden;
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -20px;
+}
+
+.confetti-piece--square {
+  border-radius: 2px;
+}
+
+.confetti-piece--circle {
+  border-radius: 50%;
+}
+

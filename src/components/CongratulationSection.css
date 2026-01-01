@@ -1,0 +1,120 @@
+.congrats-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+  overflow: hidden;
+}
+
+/* ===== Section Variations ===== */
+.congrats-section--even .congrats-section__glow {
+  left: 20%;
+  background: radial-gradient(
+    circle,
+    rgba(212, 175, 55, 0.08) 0%,
+    transparent 60%
+  );
+}
+
+.congrats-section--odd .congrats-section__glow {
+  right: 20%;
+  background: radial-gradient(
+    circle,
+    rgba(201, 70, 61, 0.06) 0%,
+    transparent 60%
+  );
+}
+
+/* ===== Decoration ===== */
+.congrats-section__decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.congrats-section__glow {
+  position: absolute;
+  width: 60vw;
+  height: 60vw;
+  max-width: 600px;
+  max-height: 600px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  filter: blur(60px);
+}
+
+/* ===== Message ===== */
+.congrats-section__message-wrapper {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 480px;
+  padding: 0 var(--spacing-lg);
+}
+
+.congrats-section__message {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: var(--spacing-lg);
+  box-shadow: 
+    0 20px 60px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.congrats-section__text {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 400;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.5;
+  color: var(--color-white-soft);
+  letter-spacing: 0.01em;
+}
+
+/* ===== Photos Container ===== */
+.congrats-section__photos {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.congrats-section__photos > * {
+  pointer-events: auto;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .congrats-section {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .congrats-section__message-wrapper {
+    padding: 0 var(--spacing-md);
+    max-width: 100%;
+  }
+  
+  .congrats-section__message {
+    padding: var(--spacing-md);
+  }
+  
+  .congrats-section__glow {
+    width: 80vw;
+    height: 80vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .congrats-section__text {
+    font-size: 1.2rem;
+  }
+}
+

@@ -1,0 +1,17 @@
+.sparkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.sparkle {
+  position: absolute;
+  background: var(--color-gold-light);
+  border-radius: 50%;
+  box-shadow: 
+    0 0 6px var(--color-gold-light),
+    0 0 12px var(--color-gold);
+}
+
